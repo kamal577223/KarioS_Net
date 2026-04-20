@@ -1,0 +1,12 @@
+version: "3"
+
+services:
+  cowrie:
+    image: cowrie/cowrie
+    container_name: cowrie
+    ports:
+      - "2222:2222"
+      - "2223:2223"
+    volumes:
+      - ./logs:/cowrie/cowrie-git/var/log/cowrie
+    restart: always

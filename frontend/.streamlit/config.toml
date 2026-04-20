@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#00FF00"         # Matrix/Security Green
+backgroundColor = "#0E1117"     # Deep Dark Grey
+secondaryBackgroundColor = "#1b2129"
+textColor = "#FFFFFF"
+font = "monospace"              # Terminal look

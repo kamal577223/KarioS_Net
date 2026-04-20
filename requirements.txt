@@ -1,0 +1,12 @@
+streamlit
+plotly
+pandas
+streamlit-autorefresh
+pymongo
+docker
+scikit-learn
+joblib
+requests
+folium
+streamlit-folium
+scapy

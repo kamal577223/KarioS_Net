@@ -1,0 +1,14 @@
+/* Make the terminal text glow like a real hacker console */
+.stCode {
+    border-left: 5px solid #00FF00 !important;
+    background-color: #000000 !important;
+    color: #00FF00 !important;
+    text-shadow: 0 0 5px #00FF00;
+}
+
+/* Custom header styling */
+h1 {
+    color: #00FF00 !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}

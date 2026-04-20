@@ -1,0 +1,58 @@
+system:
+  name: "GhostNet Vortex"
+  license_required: true
+  timezone: UTC
+  admin_email: "security@local"
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  token_expiry_minutes: 30
+  rate_limit_per_minute: 30
+  secret_key: "supersecretlocalchangeme"
+
+database:
+  uri: "mongodb://localhost:27017/"
+  name: "ghostnet_vortex"
+
+logging:
+  path: "logs"
+  level: "INFO"
+  max_bytes: 5242880
+  backup_count: 5
+  files:
+    system: "system.log"
+    errors: "errors.log"
+    network: "network.log"
+    alerts: "alerts.log"
+
+alerts:
+  email:
+    enabled: false
+    smtp_host: "localhost"
+    smtp_port: 25
+    sender: "ghostnet@local"
+    recipients: ["security@local"]
+  telegram:
+    enabled: false
+    bot_token: ""
+    chat_id: ""
+  severity_threshold: "HIGH"
+
+monitoring:
+  refresh_seconds: 2
+  backup_interval_hours: 24
+  cpu_threshold: 85
+  memory_threshold: 90
+  disk_threshold: 90
+  service_poll_seconds: 5
+
+security:
+  session_timeout_minutes: 60
+  max_login_attempts: 5
+  lockout_minutes: 15
+  login_rate_limit: 5
+
+license:
+  expected_prefix: "GHST-2026-"
+  grace_days: 0

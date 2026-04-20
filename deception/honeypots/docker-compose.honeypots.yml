@@ -1,0 +1,24 @@
+version: "3"
+
+services:
+
+  cowrie_ssh:
+    image: cowrie/cowrie
+    container_name: cowrie_ssh
+    ports:
+      - "2222:2222"
+    restart: always
+
+  cowrie_telnet:
+    image: cowrie/cowrie
+    container_name: cowrie_telnet
+    ports:
+      - "2223:2223"
+    restart: always
+
+  cowrie_ftp:
+    image: cowrie/cowrie
+    container_name: cowrie_ftp
+    ports:
+      - "2224:2224"
+    restart: always

@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  # STEP 6: SECURE FORENSIC LOGGING (Database)
+  vortex-db:
+    image: mongo:latest
+    container_name: vortex_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - vortex_data:/data/db
+
+  # STEP 7: COMPREHENSIVE COMMAND CONSOLE (Frontend)
+  vortex-dashboard:
+    build: 
+      context: .
+      dockerfile: frontend/Dockerfile
+    container_name: vortex_dashboard
+    ports:
+      - "8501:8501"
+    depends_on:
+      - vortex-db
+    environment:
+      - MONGO_URI=mongodb://vortex-db:27017/
+
+volumes:
+  vortex_data:

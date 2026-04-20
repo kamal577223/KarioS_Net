@@ -1,0 +1,17 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	worktree = C:/Users/kamal/Downloads/VS_WEB/Ghostnet_vortex
+	symlinks = false
+	ignorecase = true
+[user]
+	name = kamal
+	email = kamal@users.noreply.github.com
+[remote "origin"]
+	url = https://github.com/kamal577223/KarioS_Net.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
